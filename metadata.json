@@ -1,0 +1,6 @@
+{
+  "name": "美元流动性",
+  "description": "美国市场流动性监控终端：实时追踪美联储资产负债表、TGA、ON RRP、货币市场利差、美债波动与信用环境，结合AI提供宏观解读。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

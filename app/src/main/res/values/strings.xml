@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">美元流动性</string>
+    <string name="terminal_subtitle">US MACRO LIQUIDITY TERMINAL</string>
+    <string name="tab_overview">总览</string>
+    <string name="tab_pool">水池</string>
+    <string name="tab_stress">压力</string>
+    <string name="tab_ai_brief">AI解读</string>
+    <string name="action_refresh">同步官方数据</string>
+    <string name="action_retry">重试同步</string>
+    <string name="action_score_details">评分拆解</string>
+    <string name="action_generate_brief">生成今日流动性简报</string>
+    <string name="action_regenerate_brief">重新生成简报</string>
+    <string name="status_syncing">正在同步美联储与财政部数据…</string>
+    <string name="status_cached">显示本地缓存数据</string>
+    <string name="status_live">官方接口已连接</string>
+    <string name="label_net_liquidity">美元净流动性</string>
+    <string name="label_health_score">综合流动性评分</string>
+    <string name="label_inflow_valve">进水 · 联储资产</string>
+    <string name="label_drain_tga">抽水 · 财政部TGA</string>
+    <string name="label_drain_rrp">蓄泄 · ON RRP</string>
+</resources>
